@@ -2,23 +2,6 @@
 
 A personal [Claude Code](https://code.claude.com) plugin marketplace.
 
-## Access
-
-This repository is private. Claude Code clones it with your own git credentials, so you need read access to the repository and a working git login on your machine:
-
-```bash
-gh auth login
-gh auth setup-git
-```
-
-If SSH to GitHub is not set up for you, make Claude Code use HTTPS right away (for example in your shell profile):
-
-```bash
-export CLAUDE_CODE_PLUGIN_PREFER_HTTPS=1
-```
-
-With background auto-update on, also set `CLAUDE_CODE_PLUGIN_KEEP_MARKETPLACE_ON_FAILURE=1` so a failed credential check keeps your existing copy.
-
 ## Install
 
 In a Claude Code session:
