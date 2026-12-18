@@ -1,0 +1,15 @@
+{
+  "name": "hello-tools",
+  "version": "0.1.0",
+  "description": "Starter plugin with a greeting skill",
+  "author": {
+    "name": "harald-mue",
+    "url": "https://github.com/harald-mue"
+  },
+  "repository": "https://github.com/harald-mue/my-market-place",
+  "license": "MIT",
+  "keywords": [
+    "example",
+    "starter"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "my-market-place",
+  "description": "Personal Claude Code plugins by harald-mue",
+  "owner": {
+    "name": "harald-mue",
+    "url": "https://github.com/harald-mue"
+  },
+  "plugins": [
+    {
+      "name": "hello-tools",
+      "source": "./plugins/hello-tools",
+      "description": "Starter plugin with a greeting skill",
+      "category": "productivity",
+      "tags": ["example", "starter"]
+    }
+  ]
+}
