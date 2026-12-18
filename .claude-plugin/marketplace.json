@@ -8,16 +8,6 @@
   },
   "plugins": [
     {
-      "name": "hello-tools",
-      "source": "./plugins/hello-tools",
-      "description": "Starter plugin with a greeting skill",
-      "category": "productivity",
-      "tags": [
-        "example",
-        "starter"
-      ]
-    },
-    {
       "name": "ubuntu-care",
       "source": "./plugins/ubuntu-care",
       "description": "Health card at session start, disk usage analysis, and guided cleanup of temp files, caches and Docker on Ubuntu",

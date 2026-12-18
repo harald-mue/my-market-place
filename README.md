@@ -25,14 +25,14 @@ In a Claude Code session:
 
 ```text
 /plugin marketplace add harald-mue/my-market-place
-/plugin install hello-tools@my-market-place
+/plugin install ubuntu-care@my-market-place
 ```
 
 Or from a shell:
 
 ```bash
 claude plugin marketplace add harald-mue/my-market-place
-claude plugin install hello-tools@my-market-place
+claude plugin install ubuntu-care@my-market-place
 ```
 
 Update later with `/plugin marketplace update my-market-place`.
@@ -41,7 +41,6 @@ Update later with `/plugin marketplace update my-market-place`.
 
 | Plugin | Description |
 |---|---|
-| `hello-tools` | Starter plugin with a greeting skill (`/hello-tools:hello`) |
 | `ubuntu-care` | Health card at session start, disk usage analysis, cleanup of temp files, caches and Docker ([details](plugins/ubuntu-care/README.md)) |
 
 ## Layout
@@ -67,7 +66,7 @@ plugins/<plugin>/
 ```bash
 claude plugin validate .
 claude plugin marketplace add ./
-claude plugin install hello-tools@my-market-place
+claude plugin install ubuntu-care@my-market-place
 ```
 
 ## License
