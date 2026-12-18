@@ -1,0 +1,13 @@
+{
+  "name": "ubuntu-care",
+  "version": "0.1.0",
+  "description": "Keep an Ubuntu machine tidy: a health card at session start, disk usage analysis, and guided cleanup of temp files, caches and Docker",
+  "author": {
+    "name": "harald-mue",
+    "url": "https://github.com/harald-mue"
+  },
+  "repository": "https://github.com/harald-mue/my-market-place",
+  "license": "MIT",
+  "keywords": ["ubuntu", "linux", "disk", "cleanup", "docker", "health"],
+  "types": "./types/index.d.ts"
+}

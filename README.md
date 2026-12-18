@@ -42,6 +42,7 @@ Update later with `/plugin marketplace update my-market-place`.
 | Plugin | Description |
 |---|---|
 | `hello-tools` | Starter plugin with a greeting skill (`/hello-tools:hello`) |
+| `ubuntu-care` | Health card at session start, disk usage analysis, cleanup of temp files, caches and Docker ([details](plugins/ubuntu-care/README.md)) |
 
 ## Layout
 
